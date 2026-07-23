@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: sleepy-archimedes-e5f003f423-srv
+  namespace: apps-prod
+spec:
+  selector:
+    app: sleepy-archimedes-e5f003f423
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: NodePort
